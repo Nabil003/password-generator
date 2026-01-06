@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    background-color: rgb(0, 0, 0);
+    text-align:center;
+    font-family: "Source Code Pro", monospace;
+}
+
+.hero-section {
+    margin-top: 200px;
+}
+
+.sub-hero-section {
+    margin-top: 3px;
+}
+
+.button-styling {
+    margin-top: 45px;
+    user-select: none;
+}
+
+
+#generate {
+    color: white;
+}
+
+#random-password {
+    color: #4ADF86;
+    
+}
+
+#insecure {
+    color: red;
+}
+
+
+
+#message {
+    color: white;
+}
+
+
+#generate-password {
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: bold;
+    margin-top: 30px;
+    background-color: #10B981;
+    color: white;
+    padding: 10px;
+    border: 2px solid  #10B981;
+    border-radius: 5px;
+}
+
+hr {
+    width: 380px;
+    margin-top: 40px;
+    color: #2F3E53;
+}
+
+#btn-one {
+    border: 2px solid #2F3E53;
+    background-color: #2F3E53;
+    color:#55F991;
+    font-family: "Source Code Pro", monospace;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 10px;
+    user-select: text;
+    cursor: text;
+
+}
+
+#btn-two {
+    border: 2px solid #2F3E53;
+    background-color: #2F3E53;
+    color:#55F991;
+    font-family: "Source Code Pro", monospace;
+    font-weight: bold;
+    border-radius: 5px;
+    padding: 10px;
+    user-select: text;
+    cursor: text;
+}
